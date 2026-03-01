@@ -1,0 +1,4 @@
+subconscious-sdk
+pydantic
+streamlit
+python-dotenv
